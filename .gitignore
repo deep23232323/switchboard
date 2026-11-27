@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+.check-logs/
+dump.rdb
+
+.early.coverage
